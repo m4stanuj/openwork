@@ -9,6 +9,10 @@
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)]()
 [![CI](https://github.com/m4stanuj/openwork/actions/workflows/ci.yml/badge.svg)](https://github.com/m4stanuj/openwork/actions)
 
+<div align="center">
+  <img src="assets/openwork-sync-demo.gif" alt="OpenWork Master MCP Control Plane Sync" width="95%" />
+</div>
+
 ---
 
 ## 💥 The Problem
